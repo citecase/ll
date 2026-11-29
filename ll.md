@@ -4132,3 +4132,14 @@
 ### [2026 LiveLaw (SC) 1216 | STATE BANK OF INDIA Versus STATE OF MAHARASHTRA & ORS.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1216-state-bank-of-india-versus-state-of-maharashtra-ors-560259)
 *Published on: Fri, 27 Nov 2026 07:56:34 GMT*
 
+### [2026 LiveLaw (SC) 1222 | THE STATE OF UTTAR PRADESH VERSUS NOIDA POWER COMPANY LIMITED & ANR. (with connected matter)](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1222-the-state-of-uttar-pradesh-versus-noida-power-company-limited-anr-with-connected-matter-560455)
+*Published on: Sat, 28 Nov 2026 16:20:51 GMT*
+
+
+### [2026 LiveLaw (SC) 1221 |  HINDU DHARMA PARISHAD THE UNION OF INDIA AND ORS](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1221-hindu-dharma-parishad-the-union-of-india-and-ors-560406)
+*Published on: Sat, 28 Nov 2026 09:38:58 GMT*
+
+
+### [2026 LiveLaw (SC) 1220 | STATE OF PUNJAB VERSUS NEERAJ RANA @ SONU AND OTHERS](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1220-state-of-punjab-versus-neeraj-rana-sonu-and-others-560401)
+*Published on: Sat, 28 Nov 2026 09:19:53 GMT*
+
