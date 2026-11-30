@@ -4143,3 +4143,10 @@
 ### [2026 LiveLaw (SC) 1220 | STATE OF PUNJAB VERSUS NEERAJ RANA @ SONU AND OTHERS](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1220-state-of-punjab-versus-neeraj-rana-sonu-and-others-560401)
 *Published on: Sat, 28 Nov 2026 09:19:53 GMT*
 
+### [2026 LiveLaw (SC) 1224 | Sheopujan Singh @ SP Singh v Union of India & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1224-sheopujan-singh-sp-singh-v-union-of-india-ors-560504)
+*Published on: Mon, 30 Nov 2026 04:51:51 GMT*
+
+
+### [2026 LiveLaw (SC) 1223 | The Executive Engineer and Administrative Officer versus Kottaisamy and others etc.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1223-the-executive-engineer-and-administrative-officer-versus-kottaisamy-and-others-etc-560468)
+*Published on: Sun, 29 Nov 2026 06:21:16 GMT*
+
