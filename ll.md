@@ -4150,3 +4150,30 @@
 ### [2026 LiveLaw (SC) 1223 | The Executive Engineer and Administrative Officer versus Kottaisamy and others etc.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1223-the-executive-engineer-and-administrative-officer-versus-kottaisamy-and-others-etc-560468)
 *Published on: Sun, 29 Nov 2026 06:21:16 GMT*
 
+### [2026 LiveLaw (SC )1235 | Prakash Singh v Union of India](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1235-prakash-singh-v-union-of-india-560800)
+*Published on: Tue, 01 Dec 2026 12:20:01 GMT*
+
+
+### [2026 LiveLaw (SC) 1234 | Sucheta Dalal v. Union of India & Ors.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1234-sucheta-dalal-v-union-of-india-ors-560797)
+*Published on: Tue, 01 Dec 2026 12:08:11 GMT*
+
+
+### [2026 LiveLaw (SC) 1233 | CGST and Central Excise Commissioner, Indore versus Indore Treasure Market City Pvt. Ltd.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1233-cgst-and-central-excise-commissioner-indore-versus-indore-treasure-market-city-pvt-ltd-560729)
+*Published on: Tue, 01 Dec 2026 06:10:54 GMT*
+
+
+### [2026 LiveLaw (SC) 1232 | Union of India v Abaso Ganpat Ghadge & Anr Etc](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1232-union-of-india-v-abaso-ganpat-ghadge-anr-etc-560725)
+*Published on: Tue, 01 Dec 2026 06:04:46 GMT*
+
+
+### [2026 LiveLaw (SC) 1231 | State of Jharkhand & Ors. Uday Narayan Mishra](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1231-state-of-jharkhand-ors-uday-narayan-mishra-560722)
+*Published on: Tue, 01 Dec 2026 05:54:33 GMT*
+
+
+### [2026 LiveLaw (SC) 1230 | Optimal Power Synergy India Pvt. Ltd. v Bharat Heavy Electricals Limited - Electronics Division](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1230-optimal-power-synergy-india-pvt-ltd-v-bharat-heavy-electricals-limited-electronics-division-560715)
+*Published on: Tue, 01 Dec 2026 05:13:25 GMT*
+
+
+### [2026 LiveLaw (SC) 1229  | SHRIMANT VIKRAMSINGH/LAKSHMANSINGH RAJE JADHAV RAO & ORS. VERSUS GULAB DIDALISHA FAKIR & ORS.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1229-shrimant-vikramsinghlakshmansingh-raje-jadhav-rao-ors-versus-gulab-didalisha-fakir-ors-560704)
+*Published on: Tue, 01 Dec 2026 04:42:26 GMT*
+
