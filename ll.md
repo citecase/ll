@@ -4177,3 +4177,26 @@
 ### [2026 LiveLaw (SC) 1229  | SHRIMANT VIKRAMSINGH/LAKSHMANSINGH RAJE JADHAV RAO & ORS. VERSUS GULAB DIDALISHA FAKIR & ORS.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1229-shrimant-vikramsinghlakshmansingh-raje-jadhav-rao-ors-versus-gulab-didalisha-fakir-ors-560704)
 *Published on: Tue, 01 Dec 2026 04:42:26 GMT*
 
+### [2026 LiveLaw (SC) 1241 | M/s Indian Oil Corporation Limited Versus The State of Karnataka (with connected matters)](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1241-ms-indian-oil-corporation-limited-versus-the-state-of-karnataka-with-connected-matters-561009)
+*Published on: Wed, 02 Dec 2026 15:02:28 GMT*
+
+
+### [2026 LiveLaw (SC) 1240 | Shivmurat Saket Versus The State of Madhya Pradesh & Anr.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1240-shivmurat-saket-versus-the-state-of-madhya-pradesh-anr-560995)
+*Published on: Wed, 02 Dec 2026 13:01:20 GMT*
+
+
+### [2026 LiveLaw (SC) 1239 | Jaspreet Singh Dhawan @ Shanky v State of Punjab & Anr.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1239-jaspreet-singh-dhawan-shanky-v-state-of-punjab-anr-560965)
+*Published on: Wed, 02 Dec 2026 11:50:33 GMT*
+
+
+### [2026 LiveLaw (SC) 1238 | DILIP KUMAR VERSUS STATE OF BIHAR AND ANOTHER](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1238-dilip-kumar-versus-state-of-bihar-and-another-560950)
+*Published on: Wed, 02 Dec 2026 10:46:07 GMT*
+
+
+### [2026 LiveLaw (SC) 1237 | Delhi Development Authority v Krishan Kant Sharma](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1237-delhi-development-authority-v-krishan-kant-sharma-560865)
+*Published on: Wed, 02 Dec 2026 04:44:03 GMT*
+
+
+### [2026 LiveLaw (SC) 1236 |  THE STATE OF TRIPURA & ORS. vs. SRI SAJAL DEB](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1236-the-state-of-tripura-ors-vs-sri-sajal-deb-560857)
+*Published on: Wed, 02 Dec 2026 04:23:52 GMT*
+
