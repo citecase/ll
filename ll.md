@@ -4200,3 +4200,10 @@
 ### [2026 LiveLaw (SC) 1236 |  THE STATE OF TRIPURA & ORS. vs. SRI SAJAL DEB](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1236-the-state-of-tripura-ors-vs-sri-sajal-deb-560857)
 *Published on: Wed, 02 Dec 2026 04:23:52 GMT*
 
+### [2026 LiveLaw (SC) 1243 | AMRENDRA NARAYAN SINGH VERSUS STATE OF BIHAR & ANR](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1243-amrendra-narayan-singh-versus-state-of-bihar-anr-561059)
+*Published on: Thu, 03 Dec 2026 07:31:45 GMT*
+
+
+### [2026 LiveLaw (SC) 1242 | Irshad Khan & Ors. v. State of U.P.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1242-irshad-khan-ors-v-state-of-up-561032)
+*Published on: Thu, 03 Dec 2026 04:47:00 GMT*
+
