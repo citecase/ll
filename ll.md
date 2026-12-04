@@ -4207,3 +4207,6 @@
 ### [2026 LiveLaw (SC) 1242 | Irshad Khan & Ors. v. State of U.P.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1242-irshad-khan-ors-v-state-of-up-561032)
 *Published on: Thu, 03 Dec 2026 04:47:00 GMT*
 
+### [2026 LiveLaw (SC) 1244 | SUMARATH LAL MEENA Versus STATE OF RAJASTHAN](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1244-sumarath-lal-meena-versus-state-of-rajasthan-561189)
+*Published on: Fri, 04 Dec 2026 08:05:22 GMT*
+
