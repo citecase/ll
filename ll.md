@@ -4210,3 +4210,6 @@
 ### [2026 LiveLaw (SC) 1244 | SUMARATH LAL MEENA Versus STATE OF RAJASTHAN](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1244-sumarath-lal-meena-versus-state-of-rajasthan-561189)
 *Published on: Fri, 04 Dec 2026 08:05:22 GMT*
 
+### [2026 LiveLaw (SC 1245 | Karanartham Viramah Foundation v Union of India & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1245-karanartham-viramah-foundation-v-union-of-india-ors-561287)
+*Published on: Sat, 05 Dec 2026 03:35:22 GMT*
+
