@@ -4213,3 +4213,14 @@
 ### [2026 LiveLaw (SC 1245 | Karanartham Viramah Foundation v Union of India & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1245-karanartham-viramah-foundation-v-union-of-india-ors-561287)
 *Published on: Sat, 05 Dec 2026 03:35:22 GMT*
 
+### [2026 LiveLaw (SC) 1248 | V.P. MUHAMMED AYOOB VS. M/S BHARAT PETROLEUM CORPORATION LIMITED & ORS. ETC](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1248-vp-muhammed-ayoob-vs-ms-bharat-petroleum-corporation-limited-ors-etc-561364)
+*Published on: Sat, 05 Dec 2026 15:45:04 GMT*
+
+
+### [2026 LiveLaw (SC) 1247 | Legal Heirs of Deceased Fakirchand Ambaram Patel & Anr. Versus Official Liquidator of Amruta Mills Limited & Anr.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1247-legal-heirs-of-deceased-fakirchand-ambaram-patel-anr-versus-official-liquidator-of-amruta-mills-limited-anr-561357)
+*Published on: Sat, 05 Dec 2026 12:14:23 GMT*
+
+
+### [2026 LiveLaw (SC) 1246 |  Seclink Technologies Corporation v. State of Maharashtra & Ors.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1246-seclink-technologies-corporation-v-state-of-maharashtra-ors-561355)
+*Published on: Sat, 05 Dec 2026 12:11:39 GMT*
+
