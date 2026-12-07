@@ -4224,3 +4224,6 @@
 ### [2026 LiveLaw (SC) 1246 |  Seclink Technologies Corporation v. State of Maharashtra & Ors.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1246-seclink-technologies-corporation-v-state-of-maharashtra-ors-561355)
 *Published on: Sat, 05 Dec 2026 12:11:39 GMT*
 
+### [2026 LiveLaw (SC) 1249 | Power Grid Corporation of India Limited v. TANGEDCO & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1249-power-grid-corporation-of-india-limited-v-tangedco-ors-561398)
+*Published on: Mon, 07 Dec 2026 04:44:18 GMT*
+
