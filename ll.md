@@ -4227,3 +4227,46 @@
 ### [2026 LiveLaw (SC) 1249 | Power Grid Corporation of India Limited v. TANGEDCO & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1249-power-grid-corporation-of-india-limited-v-tangedco-ors-561398)
 *Published on: Mon, 07 Dec 2026 04:44:18 GMT*
 
+### [2026 LiveLaw (SC) 1260 | Ram Prasad Garg v. State of Uttar Pradesh](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1260-ram-prasad-garg-v-state-of-uttar-pradesh-561606)
+*Published on: Tue, 08 Dec 2026 06:31:22 GMT*
+
+
+### [2026 LiveLaw (SC) 1259 | Union Territory of Jammu and Kashmir v Syed Ishfaq Hussain Shah & Anr](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1259-union-territory-of-jammu-and-kashmir-v-syed-ishfaq-hussain-shah-anr-561601)
+*Published on: Tue, 08 Dec 2026 06:15:51 GMT*
+
+
+### [2026 LiveLaw (SC) 1258 | V Sukumar v State Represented by its Inspector of Police & Anr](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1258-v-sukumar-v-state-represented-by-its-inspector-of-police-anr-561597)
+*Published on: Tue, 08 Dec 2026 06:10:50 GMT*
+
+
+### [2026 LiveLaw (SC) 1257 | KOODA RAJAN @KOODAKKAL RAJAN VERSUS STATE OF KERALA & ANR.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1257-kooda-rajan-koodakkal-rajan-versus-state-of-kerala-anr-561592)
+*Published on: Tue, 08 Dec 2026 05:54:44 GMT*
+
+
+### [2026 LiveLaw (SC) 1256 | MAJOR SINGH (D) & ORS. VERSUS AJMER SINGH (D) THR LRS & ORS.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1256-major-singh-d-ors-versus-ajmer-singh-d-thr-lrs-ors-561577)
+*Published on: Tue, 08 Dec 2026 04:47:19 GMT*
+
+
+### [2026 LiveLaw (SC) 1255 |M/s RMH Control System v. M/s Indo Swiss Electricals and Enterprises](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1255-ms-rmh-control-system-v-ms-indo-swiss-electricals-and-enterprises-561561)
+*Published on: Mon, 07 Dec 2026 15:34:37 GMT*
+
+
+### [2026 LiveLaw (SC) 1254 | MOHAN CHANDRA P. VERSUS THE STATE OF KARNATAKA & ORS.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1254-mohan-chandra-p-versus-the-state-of-karnataka-ors-561560)
+*Published on: Mon, 07 Dec 2026 15:33:20 GMT*
+
+
+### [2026 LiveLaw (SC) 1253 | Barasha Borah Bordoloi v. Diganta Borah](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1253-barasha-borah-bordoloi-v-diganta-borah-561557)
+*Published on: Mon, 07 Dec 2026 15:29:32 GMT*
+
+
+### [2026 LiveLaw (SC) 1252 | CENTRAL BUREAU OF INVESTIGATION v.S. KANNAN](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1252-central-bureau-of-investigation-vs-kannan-561556)
+*Published on: Mon, 07 Dec 2026 15:27:37 GMT*
+
+
+### [2026 LiveLaw (SC) 1251 |  DHANALAKSHMI SRINIVASAN CHARITABLE AND EDUCATIONAL VERSUS M/S. CONSOLIDATED CONSTRUCTION CONSORTIUM LTD](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1250-dhanalakshmi-srinivasan-charitable-and-educational-versus-ms-consolidated-construction-consortium-ltd-561490)
+*Published on: Mon, 07 Dec 2026 15:30:31 GMT*
+
+
+### [2026 LiveLaw (SC) 1250 | Sathish N Vaidya & Ors. v. M.P. Noronha](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1250-sathish-n-vaidya-ors-v-mp-noronha-561485)
+*Published on: Mon, 07 Dec 2026 10:21:46 GMT*
+
