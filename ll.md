@@ -4270,3 +4270,54 @@
 ### [2026 LiveLaw (SC) 1250 | Sathish N Vaidya & Ors. v. M.P. Noronha](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1250-sathish-n-vaidya-ors-v-mp-noronha-561485)
 *Published on: Mon, 07 Dec 2026 10:21:46 GMT*
 
+### [2026 LiveLaw (SC) 1273 | Union of India & Ors. v Kanhaiya Lal & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1273-union-of-india-ors-v-kanhaiya-lal-ors-561795)
+*Published on: Wed, 09 Dec 2026 08:53:11 GMT*
+
+
+### [2026 LiveLaw (SC) 1272 | M/s Accelarated Freeze Drying Co. Ltd. v. Commissioner of Income Tax](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1271-ms-accelarated-freeze-drying-co-ltd-v-commissioner-of-income-tax-561791)
+*Published on: Wed, 09 Dec 2026 08:36:51 GMT*
+
+
+### [2026 LiveLaw (SC) 1271 | Md Asif & Ors. v State NCT of Delhi & Anr](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1271-md-asif-ors-v-state-nct-of-delhi-anr-561779)
+*Published on: Wed, 09 Dec 2026 07:46:07 GMT*
+
+
+### [2026 LiveLaw (SC) 1270 | Shri Ram Mishra & Anr. v State of Chhattisgarh](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1270-shri-ram-mishra-anr-v-state-of-chhattisgarh-561776)
+*Published on: Wed, 09 Dec 2026 07:37:59 GMT*
+
+
+### [2026 LiveLaw (SC) 1269 | SHRI BIDHAN BHOWMIK & ORS. VERSUS THE STATE OF TRIPURA & ORS.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1269-shri-bidhan-bhowmik-ors-versus-the-state-of-tripura-ors-561767)
+*Published on: Wed, 09 Dec 2026 07:04:19 GMT*
+
+
+### [2026 LiveLaw (SC) 1268 | Harbhajan Singh v The Commissioner, Moradabad Division & Anr](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1268-harbhajan-singh-v-the-commissioner-moradabad-division-anr-561748)
+*Published on: Wed, 09 Dec 2026 05:45:58 GMT*
+
+
+### [2026 LiveLaw (SC) 1267 | Rohilant Ebens v Rukkumani Ammal & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1267-rohilant-ebens-v-rukkumani-ammal-ors-561742)
+*Published on: Wed, 09 Dec 2026 05:25:32 GMT*
+
+
+### [2026 LiveLaw (SC) 1266 | Akram & Ors v State of Haryana & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1266-akram-ors-v-state-of-haryana-ors-561736)
+*Published on: Wed, 09 Dec 2026 05:01:36 GMT*
+
+
+### [2026 LiveLaw (SC) 1265 | Ajay Kumar Lal & Ors v State of Bihar & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1265-ajay-kumar-lal-ors-v-state-of-bihar-ors-561730)
+*Published on: Wed, 09 Dec 2026 04:43:40 GMT*
+
+
+### [2026 LiveLaw (SC) 1264 | YASH @ YASHLO .VS. STATE OF GUJARAT](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1264-yash-yashlo-vs-state-of-gujarat-561688)
+*Published on: Tue, 08 Dec 2026 13:43:30 GMT*
+
+
+### [2026 LiveLaw (SC) 1263 |  JAVED REHMAN SHAIKH VERSUS THE STATE OF MAHARASHTRA](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1263-javed-rehman-shaikh-versus-the-state-of-maharashtra-561686)
+*Published on: Tue, 08 Dec 2026 13:37:21 GMT*
+
+
+### [2026 LiveLaw (SC) 1262 |  B.N. SINGH VERSUS M/S HINDUSTAN ANTIBIOTIC LTD](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1262-bn-singh-versus-ms-hindustan-antibiotic-ltd-561682)
+*Published on: Tue, 08 Dec 2026 13:20:28 GMT*
+
+
+### [2026 LiveLaw (SC) 1261 | State of Uttarakhand & Ors. v Anuradah Rai & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1261-state-of-uttarakhand-ors-v-anuradah-rai-ors-561654)
+*Published on: Tue, 08 Dec 2026 11:18:18 GMT*
+
