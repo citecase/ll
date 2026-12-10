@@ -4321,3 +4321,14 @@
 ### [2026 LiveLaw (SC) 1261 | State of Uttarakhand & Ors. v Anuradah Rai & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1261-state-of-uttarakhand-ors-v-anuradah-rai-ors-561654)
 *Published on: Tue, 08 Dec 2026 11:18:18 GMT*
 
+### [2026 LiveLaw (SC) 1276 | Union of India v. Mansukh Shah HUF & Ors.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1276-union-of-india-v-mansukh-shah-huf-ors-561980)
+*Published on: Thu, 10 Dec 2026 09:49:08 GMT*
+
+
+### [2026 LiveLaw (SC) 1275 | SUGUNAN V. VS. STATE OF KERALA AND OTHERS](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1275-sugunan-v-vs-state-of-kerala-and-others-561954)
+*Published on: Thu, 10 Dec 2026 07:42:42 GMT*
+
+
+### [2026 LiveLaw (SC) 1274 |  Mukesh Malhotra Versus Ramniwas Rawat & Ors.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1274-mukesh-malhotra-versus-ramniwas-rawat-ors-561869)
+*Published on: Thu, 10 Dec 2026 10:35:25 GMT*
+
