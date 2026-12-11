@@ -4332,3 +4332,26 @@
 ### [2026 LiveLaw (SC) 1274 |  Mukesh Malhotra Versus Ramniwas Rawat & Ors.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1274-mukesh-malhotra-versus-ramniwas-rawat-ors-561869)
 *Published on: Thu, 10 Dec 2026 10:35:25 GMT*
 
+### [2026 LiveLaw (SC) 1282 | Abhishek Mundhra & Ors v Commissioner of Customs (Preventive)](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1281-abhishek-mundhra-ors-v-commissioner-of-customs-preventive-562174)
+*Published on: Fri, 11 Dec 2026 10:31:46 GMT*
+
+
+### [2026 LiveLaw (SC) 1281 |  Pritam Lal Yadav v Qiyamuddin Ahmed](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1281-pritam-lal-yadav-v-qiyamuddin-ahmed-562170)
+*Published on: Fri, 11 Dec 2026 10:25:51 GMT*
+
+
+### [2026 LiveLaw (SC) 1280 | M/s. Grand Tower Private Ltd. & Ors. v. State of Haryana & Ors.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1280-ms-grand-tower-private-ltd-ors-v-state-of-haryana-ors-562166)
+*Published on: Fri, 11 Dec 2026 10:21:44 GMT*
+
+
+### [2026 LiveLaw (SC) 1279 | Chandraprakash Kailas Chavan & Ors. v. State of Maharashtra & Anr.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1279-chandraprakash-kailas-chavan-ors-v-state-of-maharashtra-anr-562078)
+*Published on: Fri, 11 Dec 2026 05:14:01 GMT*
+
+
+### [2026 LiveLaw (SC) 1278 |  POPATBHAI KANABHAI MAKWANA & ORS. VERSUS THE SECRETARY EDUCATION DEPARTMENT, STATE OF GUJARAT](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1278-popatbhai-kanabhai-makwana-ors-versus-the-secretary-education-department-state-of-gujarat-562073)
+*Published on: Fri, 11 Dec 2026 05:02:59 GMT*
+
+
+### [2026 LiveLaw (SC) 1277 | Vijay Kumar v State of Haryana & Ors (with Rajinder Parshad & Ors. v State of Haryana & Ors.)](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1277-vijay-kumar-v-state-of-haryana-ors-with-rajinder-parshad-ors-v-state-of-haryana-ors-562050)
+*Published on: Thu, 10 Dec 2026 15:54:22 GMT*
+
