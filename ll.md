@@ -4355,3 +4355,14 @@
 ### [2026 LiveLaw (SC) 1277 | Vijay Kumar v State of Haryana & Ors (with Rajinder Parshad & Ors. v State of Haryana & Ors.)](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1277-vijay-kumar-v-state-of-haryana-ors-with-rajinder-parshad-ors-v-state-of-haryana-ors-562050)
 *Published on: Thu, 10 Dec 2026 15:54:22 GMT*
 
+### [2026 LiveLaw (SC) 1285 | M.C. Singla v. Union of India](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1285-mc-singla-v-union-of-india-562313)
+*Published on: Sat, 12 Dec 2026 12:11:05 GMT*
+
+
+### [2026 LiveLaw (SC) 1284 | State of Jharkhand & Ors v Neelam & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1284-state-of-jharkhand-ors-v-neelam-ors-562276)
+*Published on: Sat, 12 Dec 2026 06:34:50 GMT*
+
+
+### [2026 LiveLaw (SC) 1283 | HASINA YASMIN & OTHERS VERSUS NATIONAL INSURANCE CO. LTD. & ANOTHER](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1283-hasina-yasmin-others-versus-national-insurance-co-ltd-another-562255)
+*Published on: Sat, 12 Dec 2026 03:10:57 GMT*
+
