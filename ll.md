@@ -4389,3 +4389,38 @@
 ### [2026 LiveLaw (SC) 1286 | M/S GURU RAMDAS CONSTRUCTIONS VS. GOVT. OF NCT OF DELHI & ORS.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1286-ms-guru-ramdas-constructions-vs-govt-of-nct-of-delhi-ors-562342)
 *Published on: Sun, 13 Dec 2026 03:34:59 GMT*
 
+### [2026 LiveLaw (SC) 1301 | UBS Switzerland AG v. State of West Bengal & Ors.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1301-ubs-switzerland-ag-v-state-of-west-bengal-ors-562729)
+*Published on: Tue, 15 Dec 2026 15:35:05 GMT*
+
+
+### [2026 LiveLaw (SC) 1300 | PRATAP SINGH v. RAMRATAN AND OTHERS](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1300-pratap-singh-v-ramratan-and-others-562719)
+*Published on: Tue, 15 Dec 2026 14:06:32 GMT*
+
+
+### [2026 LiveLaw (SC) 1299 | Nem Chand Ghiya v. Deputy Commissioner of Income Tax & Ors.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1299-nem-chand-ghiya-v-deputy-commissioner-of-income-tax-ors-562712)
+*Published on: Tue, 15 Dec 2026 13:42:36 GMT*
+
+
+### [2026 LiveLaw (SC) 1298 | Musstt Bhanu Nessa @ Bhanu Nessa v. Union of India](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1298-musstt-bhanu-nessa-bhanu-nessa-v-union-of-india-562704)
+*Published on: Tue, 15 Dec 2026 13:17:57 GMT*
+
+
+### [2026 LiveLaw (SC) 1297 | Puneet Singh Seehra v State of Haryana](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1297-puneet-singh-seehra-v-state-of-haryana-562701)
+*Published on: Tue, 15 Dec 2026 13:11:37 GMT*
+
+
+### [2026 LiveLaw (SC) 1296 | Premwati v State of Uttar Pradesh & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1296-premwati-v-state-of-uttar-pradesh-ors-562679)
+*Published on: Tue, 15 Dec 2026 11:42:43 GMT*
+
+
+### [2026 LiveLaw (SC) 1295 |  Govind v State of Madhya Pradesh](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1295-govind-v-state-of-madhya-pradesh-562576)
+*Published on: Tue, 15 Dec 2026 05:19:45 GMT*
+
+
+### [2026 LiveLaw (SC) 1294 |  Sonia v. Gaytri Devi & Ors.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1294-sonia-v-gaytri-devi-ors-562570)
+*Published on: Tue, 15 Dec 2026 04:42:16 GMT*
+
+
+### [2026 LiveLaw (SC) 1293 | SARITA DEVI JAIN VERSUS DYOTIKANA MEDHI AND OTHERS](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1293-sarita-devi-jain-versus-dyotikana-medhi-and-others-562549)
+*Published on: Tue, 15 Dec 2026 03:13:31 GMT*
+
