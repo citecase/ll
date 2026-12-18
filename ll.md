@@ -4446,3 +4446,46 @@
 ### [2026 LiveLaw (SC) 1305 | Ghulam Nabi Kaboo v Sheikh Abdul Rehman](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1305-ghulam-nabi-kaboo-v-sheikh-abdul-rehman-562864)
 *Published on: Wed, 16 Dec 2026 11:19:47 GMT*
 
+### [2026 LiveLaw (SC) 1318 | AYODHYA SHARAN SHARMA VERSUS MUNICIPAL CORPORATION GWALIOR AND OTHERS](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1318-ayodhya-sharan-sharma-versus-municipal-corporation-gwalior-and-others-563106)
+*Published on: Thu, 17 Dec 2026 15:56:29 GMT*
+
+
+### [2026 LiveLaw (SC) 1317 | DASHRATH VERSUS STATE OF MAHARASHTRA](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1317-dashrath-versus-state-of-maharashtra-563103)
+*Published on: Thu, 17 Dec 2026 15:51:42 GMT*
+
+
+### [2026 LiveLaw (SC) 1316 | ANJU VERSUS STATE OF MADHYA PRADESH](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1316-anju-versus-state-of-madhya-pradesh-563100)
+*Published on: Thu, 17 Dec 2026 15:46:12 GMT*
+
+
+### [2026 LiveLaw (SC) 1315 | AK Lilhori v State of Madhya Pradesh & Anr](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1315-ak-lilhori-v-state-of-madhya-pradesh-anr-563076)
+*Published on: Thu, 17 Dec 2026 14:06:36 GMT*
+
+
+### [2026 LiveLaw (SC) 1314 | PUNJAB STATE HUMAN RIGHTS COMMISSION Vs JATT RAM](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1314-punjab-state-human-rights-commission-vs-jatt-ram-563050)
+*Published on: Thu, 17 Dec 2026 11:45:53 GMT*
+
+
+### [2026 LiveLaw (SC) 1313 | M/s Mekaster Telematics Ltd. (through its Managing Director) v MD, Pradeshiya Industrial and Investment Corporation of UP & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1313-ms-mekaster-telematics-ltd-through-its-managing-director-v-md-pradeshiya-industrial-and-investment-corporation-of-up-ors-563047)
+*Published on: Thu, 17 Dec 2026 11:41:20 GMT*
+
+
+### [2026 LiveLaw (SC) 1312 | NISHANT GUPTA & ANR. VERSUS DHANPAT RAI GUPTA & ORS.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1312-nishant-gupta-anr-versus-dhanpat-rai-gupta-ors-563041)
+*Published on: Thu, 17 Dec 2026 11:00:15 GMT*
+
+
+### [2026 LiveLaw (SC) 1311 | SHYAM LAL COLLEGE (M) VERSUS AMAR NATH GUPTA AND OTHERS](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1311-shyam-lal-college-m-versus-amar-nath-gupta-and-others-563039)
+*Published on: Thu, 17 Dec 2026 10:57:11 GMT*
+
+
+### [2026 LiveLaw (SC) 1310 | GANGADEEN VS. VIJAY KUMAR MAURYA & ANR.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1310-gangadeen-vs-vijay-kumar-maurya-anr-563005)
+*Published on: Thu, 17 Dec 2026 08:56:22 GMT*
+
+
+### [2026 LiveLaw (SC) 1309 |  DELHI INTERNATIONAL AIRPORT LIMITED & ORS. VERSUS ONKAR INFOTECH PRIVATE LIMITED & ANR.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1309-delhi-international-airport-limited-ors-versus-onkar-infotech-private-limited-anr-562933)
+*Published on: Thu, 17 Dec 2026 05:03:43 GMT*
+
+
+### [2026 LiveLaw (SC) 1308 | Union of India v Prabodh Saxena](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1308-union-of-india-v-prabodh-saxena-562924)
+*Published on: Thu, 17 Dec 2026 04:50:56 GMT*
+
