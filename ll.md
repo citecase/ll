@@ -4489,3 +4489,42 @@
 ### [2026 LiveLaw (SC) 1308 | Union of India v Prabodh Saxena](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1308-union-of-india-v-prabodh-saxena-562924)
 *Published on: Thu, 17 Dec 2026 04:50:56 GMT*
 
+### [2026 LiveLaw (SC) 1328 | Pawan Khera v. State of Uttar Pradesh](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1328-pawan-khera-v-state-of-uttar-pradesh-563230)
+*Published on: Fri, 18 Dec 2026 11:28:56 GMT*
+
+
+### [2026 LiveLaw (SC) 1327 | COMMITTEE OF MANAGEMENT, JAMI MASJID, SAMBHAL, AHMED MARG KOT SAMBHAL v. HARI SHANKAR JAIN & OTHERS](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1327-committee-of-management-jami-masjid-sambhal-ahmed-marg-kot-sambhal-v-hari-shankar-jain-others-563228)
+*Published on: Fri, 18 Dec 2026 11:24:44 GMT*
+
+
+### [2026 LiveLaw (SC )1326 | KARANARTHAM VIRAMAH FOUNDATION v. UNION OF INDIA AND OTHERS](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1326-karanartham-viramah-foundation-v-union-of-india-and-others-563223)
+*Published on: Fri, 18 Dec 2026 11:13:27 GMT*
+
+
+### [2026 LiveLaw (SC) 1325 | NATIONAL HIGHWAYS AUTHORITY OF INDIA VERSUS SUGANDHA SAWHNEY AND ORS.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1325-national-highways-authority-of-india-versus-sugandha-sawhney-and-ors-563215)
+*Published on: Fri, 18 Dec 2026 12:06:55 GMT*
+
+
+### [2026 LiveLaw (SC) 1324 | Ashok Kumar Sinha v Union of India & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1324-ashok-kumar-sinha-v-union-of-india-ors-563198)
+*Published on: Fri, 18 Dec 2026 09:39:48 GMT*
+
+
+### [2026 LiveLaw (SC) 1323 | National Bank of Agriculture and Rural Development (NABARD) Manager & Anr. v Abdul Majid Babaso Momin & Ors.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1323-national-bank-of-agriculture-and-rural-development-nabard-manager-anr-v-abdul-majid-babaso-momin-ors-563197)
+*Published on: Fri, 18 Dec 2026 09:38:17 GMT*
+
+
+### [2026 LiveLaw (SC) 1322 | Ankita Jagannath Sonawale v. Maharashtra National Law University](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1322-ankita-jagannath-sonawale-v-maharashtra-national-law-university-563195)
+*Published on: Fri, 18 Dec 2026 09:35:37 GMT*
+
+
+### [2026 LiveLaw (SC) 1321 | M/S ARUN BHOOMI CORPORATION VERSUS JAYESH KANJI MARU](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1321-ms-arun-bhoomi-corporation-versus-jayesh-kanji-maru-563194)
+*Published on: Fri, 18 Dec 2026 09:30:35 GMT*
+
+
+### [2026 LiveLaw (SC) 1320 | PRAVEEN KUMAR Versus THE STATE OF BIHAR AND ANR.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1320-praveen-kumar-versus-the-state-of-bihar-and-anr-563192)
+*Published on: Fri, 18 Dec 2026 09:27:56 GMT*
+
+
+### [2026 LiveLaw (SC)  | M/S BAJAJ HINDUSTHAN LIMITED & ANOTHER VERSUS UNION OF INDIA & ORS. (with connected matters)](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-ms-bajaj-hindusthan-limited-another-versus-union-of-india-ors-with-connected-matters-563127)
+*Published on: Fri, 18 Dec 2026 04:53:39 GMT*
+
