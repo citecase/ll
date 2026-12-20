@@ -4528,3 +4528,22 @@
 ### [2026 LiveLaw (SC)  | M/S BAJAJ HINDUSTHAN LIMITED & ANOTHER VERSUS UNION OF INDIA & ORS. (with connected matters)](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-ms-bajaj-hindusthan-limited-another-versus-union-of-india-ors-with-connected-matters-563127)
 *Published on: Fri, 18 Dec 2026 04:53:39 GMT*
 
+### [2026 LiveLaw (SC) 1333 |  HINDUSTHAN NATIONAL GLASS AND INDUSTRIES LIMITED VERSUS M/S JEEL KANDLA SERVICE & ORS.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1333-hindusthan-national-glass-and-industries-limited-versus-ms-jeel-kandla-service-ors-563412)
+*Published on: Sun, 20 Dec 2026 03:00:01 GMT*
+
+
+### [2026 LiveLaw (SC) 1332 | Pushpa Kosle & Ors. v Ajay Kosle](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1332-pushpa-kosle-ors-v-ajay-kosle-563390)
+*Published on: Sat, 19 Dec 2026 11:50:31 GMT*
+
+
+### [2026 LiveLaw (SC) 1331 | Y. KANNEMMA VERSUS Y. LAKSHMI DEVI & ORS.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1331-y-kannemma-versus-y-lakshmi-devi-ors-563362)
+*Published on: Sat, 19 Dec 2026 06:57:30 GMT*
+
+
+### [2026 LiveLaw (SC) 1330 | Reliance Industries Limited v. Union of India and Ors.](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1330-reliance-industries-limited-v-union-of-india-and-ors-563340)
+*Published on: Sat, 19 Dec 2026 05:39:52 GMT*
+
+
+### [2026 LiveLaw (SC) 1329 | AWDHESH KUMAR SINHA VERSUS NITU SINHA & ANOTHER](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1329-awdhesh-kumar-sinha-versus-nitu-sinha-another-563338)
+*Published on: Sat, 19 Dec 2026 05:28:01 GMT*
+
