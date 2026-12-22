@@ -4547,3 +4547,22 @@
 ### [2026 LiveLaw (SC) 1329 | AWDHESH KUMAR SINHA VERSUS NITU SINHA & ANOTHER](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1329-awdhesh-kumar-sinha-versus-nitu-sinha-another-563338)
 *Published on: Sat, 19 Dec 2026 05:28:01 GMT*
 
+### [2026 LiveLaw (SC) 1338 |  GOVIND UTTAMCHANDANI VERSUS STATE OF UTTAR PRADESH AND ANOTHER](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1338-govind-uttamchandani-versus-state-of-uttar-pradesh-and-another-563534)
+*Published on: Mon, 21 Dec 2026 11:34:53 GMT*
+
+
+### [2026 LiveLaw (SC) 1337 |  In Re: Dr Shiv Balak Chaudhary, Member, Bihar Public Service Commission & Anr (Reference No.1 of 2007)](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1337-in-re-dr-shiv-balak-chaudhary-member-bihar-public-service-commission-anr-reference-no1-of-2007-563531)
+*Published on: Mon, 21 Dec 2026 11:21:29 GMT*
+
+
+### [2026 LiveLaw (SC) 1336 | Shyam Lal v State of Madhya Pradesh (now State of Chhattisgarh)](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1335-shyam-lal-v-state-of-madhya-pradesh-now-state-of-chhattisgarh-563464)
+*Published on: Mon, 21 Dec 2026 05:51:31 GMT*
+
+
+### [2026 LiveLaw (SC) 1335 | Urban Infrastructure Trustees Ltd. & Anr. v Kishor N Shah & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1334-urban-infrastructure-trustees-ltd-anr-v-kishor-n-shah-ors-563461)
+*Published on: Mon, 21 Dec 2026 05:51:16 GMT*
+
+
+### [2026 LiveLaw (SC) 1334 | Rajeshbhai Danabhai Dangar v Divisional Manager](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1334-rajeshbhai-danabhai-dangar-v-divisional-manager-563455)
+*Published on: Mon, 21 Dec 2026 05:11:46 GMT*
+
