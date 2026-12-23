@@ -4566,3 +4566,6 @@
 ### [2026 LiveLaw (SC) 1334 | Rajeshbhai Danabhai Dangar v Divisional Manager](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1334-rajeshbhai-danabhai-dangar-v-divisional-manager-563455)
 *Published on: Mon, 21 Dec 2026 05:11:46 GMT*
 
+### [2026 LiveLaw (SC) 1339 | Union of India & Ors. v G Yesumani & Ors](https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1339-union-of-india-ors-v-g-yesumani-ors-563664)
+*Published on: Tue, 22 Dec 2026 08:55:18 GMT*
+
